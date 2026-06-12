@@ -1,0 +1,7 @@
+com\emberlord\entity\DonasiBarang.class
+com\emberlord\EmberLordApplication.class
+com\emberlord\entity\Korban.class
+com\emberlord\controller\DonasiController.class
+com\emberlord\repository\DonasiRepository.class
+com\emberlord\controller\KorbanController.class
+com\emberlord\repository\KorbanRepository.class
